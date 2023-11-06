@@ -1,8 +1,8 @@
 Welcome to the Virmalous wiki!
-### Pages
+# Pages
 
-### Other links
+# Other links
 
 ## ur mmom
-# ur dad
-# ur other dad
+### ur dad
+### ur other dad

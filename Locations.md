@@ -34,8 +34,8 @@ This is a boss level!
   
 ## 4 - Haunted House
 * Assignment description: 
-### 4-1 | Ghost house
-### 4-2 | Phantom hunt
+### 4-1 | Evil residency
+### 4-2 | 
 ### 4-3 | Scarecrow
 ### 4-4 | Full moon nightmare
 This is a boss level!  

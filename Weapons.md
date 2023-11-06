@@ -2,6 +2,7 @@ On this page you will find all information related to weapons
 
 # Weapons
 
+
 ## Revolver
 
 ### Basic
@@ -12,6 +13,7 @@ On this page you will find all information related to weapons
 
 ### Headhunter
 
+
 ## Shotgun
 
 ### Pump
@@ -19,6 +21,7 @@ On this page you will find all information related to weapons
 ### Double-Barrel
 
 ### Lever-Action
+
 
 ## Crossbow
 
@@ -30,6 +33,7 @@ On this page you will find all information related to weapons
 
 ### Cutter
 
+
 ## Grenade launcher
 
 ### Basic
@@ -37,6 +41,7 @@ On this page you will find all information related to weapons
 ### Sticky
 
 ### Napalm
+
 
 ## Spellbook
 

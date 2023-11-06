@@ -1,5 +1,5 @@
 ## Basic info
-*Here you will find info on each of the locations that will be featured in the game as well as existing ones.  
+*Here you will find info on each of the locations that will be featured in the game as well as existing ones.
 *Most of the locations have a Prime demon (Boss) in their last level.
 
 ## A - Apartment

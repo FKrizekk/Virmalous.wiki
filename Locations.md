@@ -36,6 +36,6 @@ This is your home and base of operations, from where you will accept assignments
 ### 5-3 | Meet your god
   
 ## 6 - Flesh rooms/Hell
-### 6-1 | Hate (Flesh room 1)
+### 6-1 | Run! (Flesh room 1)
 ### 6-2 | Insanity (Flesh room 2)
 ### 6-3 | Hell (Final boss of the game)

@@ -5,15 +5,36 @@ Here you will find info on each of the locations that will be featured in the ga
 ## A - Apartment
 
 ## 0 - Tutorial House
+### 0-1 | 
+### 0-2 | 
 
 ## 1 - Church
+### 1-1 | 
+### 1-2 | 
+### 1-3 | 
 
 ## 2 - Factory
+### 2-1 | 
+### 2-2 | 
+### 2-3 | 
 
 ## 3 - Cave
+### 3-1 | 
+### 3-2 | 
+### 3-3 | 
 
 ## 4 - Haunted House
+### 4-1 |
+### 4-2 |
+### 4-3 |
+### 4-4 |
 
 ## 5 - Astral plane
+### 5-1 | 
+### 5-2 | 
+### 5-3 | 
 
 ## 6 - Flesh rooms/Hell
+### 6-1 | Hate (Flesh room 1)
+### 6-2 | Insanity (Flesh room 2)
+### 6-3 | Hell (Final boss of the game)

@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fsteamcommunity.com%2Fsharedfiles%2Ffiledetails%2F%3Fid%3D2802862010&psig=AOvVaw1Yjgspg1TxB0-5IEAgS5-R&ust=1699373877719000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIi65JHjr4IDFQAAAAAdAAAAABAE)
+![smiley-4836223_640](https://github.com/FKrizekk/Virmalous/assets/125741066/872b7236-a9b4-4961-bc77-e9140c63ca31)

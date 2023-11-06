@@ -9,24 +9,29 @@ This is your home and base of operations, from where you will accept assignments
 * Assignment description: 
 ### 0-1 | Your first day
 ### 0-2 | Job well done
+This is a boss level!  
+
   
 ## 1 - Church
 * Assignment description: 
 ### 1-1 | Say a prayer
 ### 1-2 | Heretical slaughterhouse
 ### 1-3 | The Greatest Of All Time
+This is a boss level!  
   
 ## 2 - Factory
 * Assignment description: 
 ### 2-1 | Work day
 ### 2-2 | Electric boogaloo
 ### 2-3 | Mastermind
+This is a boss level!  
   
 ## 3 - Cave
 * Assignment description: 
 ### 3-1 | Aranea antrum
 ### 3-2 | 
 ### 3-3 | 
+This is a boss level!  
   
 ## 4 - Haunted House
 * Assignment description: 
@@ -34,14 +39,17 @@ This is your home and base of operations, from where you will accept assignments
 ### 4-2 | BOO!
 ### 4-3 | 
 ### 4-4 | 
+This is a boss level!  
   
 ## 5 - Astral plane
 * Assignment description: 
 ### 5-1 | How did we get here?
 ### 5-2 | Divine punishment
 ### 5-3 | Meet your gods
+This is a boss level!  
   
 ## 6 - Flesh rooms/Final boss
 ### 6-1 | Hate
 ### 6-2 | Insanity
 ### 6-3 | Hell
+This is a boss level!  

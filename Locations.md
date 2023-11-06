@@ -48,7 +48,7 @@ This is a boss level!
 This is a boss level!  
   
 ## 6 - Flesh rooms/Final boss
-### 6-1 | Hate
-### 6-2 | Insanity
-### 6-3 | Hell
+### 6-1 | The weakness of flesh
+### 6-2 | Crazy?
+### 6-3 | Deal with the devil
 This is a boss level!  

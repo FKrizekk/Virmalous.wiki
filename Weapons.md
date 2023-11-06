@@ -41,7 +41,7 @@ On this page you will find all information related to weapons.
 ## Grenade launcher
 
 ### Basic
-* The basic grenade launcher can be found at the start of the level (World wide web)[https://github.com/FKrizekk/Virmalous/wiki/Locations#3-2--world-wide-web].
+* The basic grenade launcher can be found at the start of the level [World wide web](https://github.com/FKrizekk/Virmalous/wiki/Locations#3-2--world-wide-web).
 
 ### Sticky
 

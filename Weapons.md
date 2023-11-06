@@ -51,7 +51,7 @@ On this page you will find all information related to weapons.
 ## Spellbook
 
 ### Basic
-* The empty spellbook can be found at the start of [Ghost House](https://github.com/FKrizekk/Virmalous/wiki/Locations#4-1--ghost-house).
+* The empty spellbook can be found at the start of [Evil residency](https://github.com/FKrizekk/Virmalous/wiki/Locations#4-1--evil-residency).
 * Does nothing, it's just a book lol.
 ### Lightning
 

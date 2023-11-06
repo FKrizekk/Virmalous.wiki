@@ -7,7 +7,7 @@ This is your home and base of operations, from where you will accept assignments
   
 ## 0 - Tutorial House
 ### 0-1 | Your first job
-### 0-2 | 
+### 0-2 | Job well done
   
 ## 1 - Church
 ### 1-1 | 
@@ -35,7 +35,7 @@ This is your home and base of operations, from where you will accept assignments
 ### 5-2 | Divine offense
 ### 5-3 | Meet your god
   
-## 6 - Flesh rooms/Hell
-### 6-1 | Hate (Flesh room 1)
-### 6-2 | Insanity (Flesh room 2)
-### 6-3 | Hell (Final boss of the game)
+## 6 - Flesh rooms/Final boss
+### 6-1 | Hate
+### 6-2 | Insanity
+### 6-3 | Hell

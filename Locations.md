@@ -27,8 +27,8 @@ This is a boss level!
   
 ## 3 - Cave
 * Assignment description: 
-### 3-1 | Aranea antrum
-### 3-2 | 
+### 3-1 | Into the dark
+### 3-2 | World-Wide-Web
 ### 3-3 | Royal court
 This is a boss level!  
   

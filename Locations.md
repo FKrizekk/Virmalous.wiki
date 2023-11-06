@@ -7,7 +7,7 @@ This is your home and base of operations, from where you will accept assignments
   
 ## 0 - Tutorial House
 * Assignment description: 
-### 0-1 | Your first day
+### 0-1 | First day
 ### 0-2 | Job well done
 This is a boss level!  
   

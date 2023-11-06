@@ -1,4 +1,7 @@
-Welcome to the Virmalous wiki!
+Welcome to the Virmalous wiki!  
+Here you can find all the information related to the game as well as direct links to each of the parts of the wiki in the pages section of this page  
+Please remember that this game and wiki are both under construction and still nowhere near done
+
 # Pages
 [Enemies](https://github.com/FKrizekk/Virmalous/wiki/Enemies)  
 

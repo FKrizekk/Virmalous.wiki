@@ -6,31 +6,37 @@
 This is your home and base of operations, from where you will accept assignments, select and upgrade your weapons. You return here after every assignment so make sure you get to know it.
   
 ## 0 - Tutorial House
+* Assignment description: 
 ### 0-1 | Your first day
 ### 0-2 | Job well done
   
 ## 1 - Church
+* Assignment description: 
 ### 1-1 | 
 ### 1-2 | 
 ### 1-3 | 
   
 ## 2 - Factory
+* Assignment description: 
 ### 2-1 | 
 ### 2-2 | Electric boogaloo
 ### 2-3 | Mastermind
   
 ## 3 - Cave
+* Assignment description: 
 ### 3-1 | Aranea antrum
 ### 3-2 | 
 ### 3-3 | 
   
 ## 4 - Haunted House
+* Assignment description: 
 ### 4-1 | Ghost house
 ### 4-2 | BOO!
 ### 4-3 | 
 ### 4-4 | 
   
 ## 5 - Astral plane
+* Assignment description: 
 ### 5-1 | How did we get here?
 ### 5-2 | Divine offense
 ### 5-3 | Meet your god

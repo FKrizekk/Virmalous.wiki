@@ -16,4 +16,4 @@ Here you will find info on each of the locations that will be featured in the ga
 
 ## 5 - Astral plane
 
-## 6-Flesh rooms/Hell
+## 6 - Flesh rooms/Hell

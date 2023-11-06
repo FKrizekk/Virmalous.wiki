@@ -1,1 +1,1 @@
-[ShotgunBasic](https://github.com/FKrizekk/Virmalous/wiki/_new?wiki%5Bname%5D=_Sidebar)
+[ShotgunBasic](https://github.com/FKrizekk/Virmalous/wiki/ShotgunBasic)

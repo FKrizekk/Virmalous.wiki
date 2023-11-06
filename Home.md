@@ -3,9 +3,9 @@ Here you can find all the information related to the game as well as direct link
 Please remember that this game and wiki are both under construction and still nowhere near done
 
 # Pages
-[Enemies](https://github.com/FKrizekk/Virmalous/wiki/Enemies)  
+-[Enemies](https://github.com/FKrizekk/Virmalous/wiki/Enemies)  
 
-[Locations](https://github.com/FKrizekk/Virmalous/wiki/Locations)  
+-[Locations](https://github.com/FKrizekk/Virmalous/wiki/Locations)  
 
-[Weapons](https://github.com/FKrizekk/Virmalous/wiki/Weapons)  
+-[Weapons](https://github.com/FKrizekk/Virmalous/wiki/Weapons)  
 # Other links

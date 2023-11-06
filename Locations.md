@@ -2,15 +2,15 @@ Here you will find info on each of the locations that will be featured in the ga
 
 # Locations
 
-## 
+## Apartment
 
-## 
+## House
 
-## 
+## Church
 
-## 
+## Factory
 
-## 
+## Cave
 
 ##
 

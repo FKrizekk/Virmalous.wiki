@@ -32,7 +32,7 @@ This is your home and base of operations, from where you will accept assignments
   
 ## 5 - Astral plane
 ### 5-1 | How did we get here?
-### 5-2 | Blasphemy
+### 5-2 | Divine offense
 ### 5-3 | Meet your god
   
 ## 6 - Flesh rooms/Hell

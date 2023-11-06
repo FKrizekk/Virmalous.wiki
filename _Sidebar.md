@@ -1,1 +1,3 @@
-[ShotgunBasic](https://github.com/FKrizekk/Virmalous/wiki/ShotgunBasic)
+1. [ShotgunBasic](https://github.com/FKrizekk/Virmalous/wiki/ShotgunBasic)
+*
+     *

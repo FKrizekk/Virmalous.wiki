@@ -2,18 +2,18 @@ Here you will find info on each of the locations that will be featured in the ga
 
 # Locations
 
-## Apartment
+## A-Apartment
 
-## House
+## 0-Tutorial House
 
-## Church
+## 1-Church
 
-## Factory
+## 2-Factory
 
-## Cave
+## 3-Cave
 
-##
+## 4-Haunted House
 
-##
+## 5-Astral plane
 
-##
+## 6-Flesh rooms/Hell

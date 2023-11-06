@@ -10,3 +10,6 @@ Please remember that this game and wiki are both under construction and still no
 [Weapons](https://github.com/FKrizekk/Virmalous/wiki/Weapons)  
 
 # Other links
+
+* https://fkrizekk.itch.io/virmalous
+* https://github.com/FKrizekk/Virmalous

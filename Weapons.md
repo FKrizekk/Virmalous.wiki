@@ -7,7 +7,7 @@ On this page you will find all information related to weapons.
 ## Revolver
 
 ### Basic
-* You start the game with it
+* You start the game with the basic revolver.
 
 ### Ricochet
 
@@ -20,7 +20,7 @@ On this page you will find all information related to weapons.
 
 ### Pump
 * This is technically the basic variation of the shotgun.
-* The pump shotgun can be found in the tutorial boss's stash room (after you beat the boss)
+* The pump shotgun can be found in the tutorial boss's stash room (after you beat the boss).
 
 ### Double-Barrel
 
@@ -30,7 +30,7 @@ On this page you will find all information related to weapons.
 ## Crossbow
 
 ### Basic
-* The basic crossbow can be found in the church boss's stash room (after you beat the boss)
+* The basic crossbow can be found in the church boss's stash room (after you beat the boss).
 ### Railgun
 
 ### Full-Auto
@@ -51,10 +51,13 @@ On this page you will find all information related to weapons.
 ## Spellbook
 
 ### Basic
-* The empty spellbook can be found at the start of [Ghost House](https://github.com/FKrizekk/Virmalous/wiki/Locations#4-1--ghost-house)
+* The empty spellbook can be found at the start of [Ghost House](https://github.com/FKrizekk/Virmalous/wiki/Locations#4-1--ghost-house).
 * Does nothing, it's just a book lol.
 ### Lightning
 
 ### Flamethrower
 
 ### Ice
+
+## Grav knife
+* The grav knife can be found in the [Electric boogaloo](https://github.com/FKrizekk/Virmalous/wiki/Locations#2-2--electric-boogaloo), it is unmissable as it is a required story item.

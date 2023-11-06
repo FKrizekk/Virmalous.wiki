@@ -3,7 +3,7 @@ Here you will find info on each of the locations that will be featured in the ga
 # Locations
 
 ## A - Apartment
-This is your home and base of operations, from where you will engage in assignments and where you will select and upgrade your weapons. You will come here after every assignment so make sure you get to know it.
+This is your home and base of operations, from where you will accept assignments, select and upgrade your weapons. You return here after every assignment so make sure you get to know it.
   
 ## 0 - Tutorial House
 ### 0-1 | 

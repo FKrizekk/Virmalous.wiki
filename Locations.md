@@ -10,7 +10,6 @@ This is your home and base of operations, from where you will accept assignments
 ### 0-1 | Your first day
 ### 0-2 | Job well done
 This is a boss level!  
-
   
 ## 1 - Church
 * Assignment description: 
@@ -30,7 +29,7 @@ This is a boss level!
 * Assignment description: 
 ### 3-1 | Aranea antrum
 ### 3-2 | 
-### 3-3 | 
+### 3-3 | Royal court
 This is a boss level!  
   
 ## 4 - Haunted House

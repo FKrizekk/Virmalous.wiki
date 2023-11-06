@@ -6,7 +6,7 @@
 This is your home and base of operations, from where you will accept assignments, select and upgrade your weapons. You return here after every assignment so make sure you get to know it.
   
 ## 0 - Tutorial House
-### 0-1 | 
+### 0-1 | Your first job
 ### 0-2 | 
   
 ## 1 - Church
@@ -16,24 +16,24 @@ This is your home and base of operations, from where you will accept assignments
   
 ## 2 - Factory
 ### 2-1 | 
-### 2-2 | 
-### 2-3 | 
+### 2-2 | Electric boogaloo
+### 2-3 | Mastermind
   
 ## 3 - Cave
-### 3-1 | 
+### 3-1 | Aranea antrum
 ### 3-2 | 
 ### 3-3 | 
   
 ## 4 - Haunted House
-### 4-1 |
-### 4-2 |
-### 4-3 |
-### 4-4 |
+### 4-1 | Ghost house
+### 4-2 | BOO!
+### 4-3 | 
+### 4-4 | 
   
 ## 5 - Astral plane
-### 5-1 | 
-### 5-2 | 
-### 5-3 | 
+### 5-1 | How did we get here?
+### 5-2 | Royal offense
+### 5-3 | Meet your god
   
 ## 6 - Flesh rooms/Hell
 ### 6-1 | Hate (Flesh room 1)

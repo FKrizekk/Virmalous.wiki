@@ -20,7 +20,7 @@ On this page you will find all information related to weapons
 
 ### Lever-Action
 
-## CrossBow
+## Crossbow
 
 ### Basic
 
@@ -37,3 +37,13 @@ On this page you will find all information related to weapons
 ### Sticky
 
 ### Napalm
+
+## Spellbook
+
+### Basic
+Does nothing, it's just a book lol.
+### Lightning
+
+### Flamethrower
+
+### Ice

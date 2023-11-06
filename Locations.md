@@ -14,7 +14,7 @@ This is a boss level!
 ## 1 - Church
 * Assignment description: 
 ### 1-1 | Say a prayer
-### 1-2 | Heretical slaughterhouse
+### 1-2 | Do not be afraid
 ### 1-3 | The Greatest Of All Time
 This is a boss level!  
   

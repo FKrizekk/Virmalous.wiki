@@ -6,7 +6,7 @@
 This is your home and base of operations, from where you will accept assignments, select and upgrade your weapons. You return here after every assignment so make sure you get to know it.
   
 ## 0 - Tutorial House
-### 0-1 | Your first job
+### 0-1 | Your first day
 ### 0-2 | Job well done
   
 ## 1 - Church

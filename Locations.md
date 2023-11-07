@@ -47,7 +47,7 @@ This is a boss level!
 ### 5-3 | Meet your gods
 This is a boss level!  
   
-## 6 - Flesh rooms/Final boss
+## 6 - Flesh rooms/Hell
 * Assignment description: ᛁᛟᚢ ᚨᚱᛖ ᚨᛚᚱᛖᛞᛁ ᛞᛖᛞ ᛏᚺᛖᚱᛖ ᛁᛊ ᚾᛟ ᛖᛊᚲᚨᛈᛖ ᛁᛟᚢ ᚨᚱᛖ ᚨᛚᚱᛖᛞᛁ ᛞᛖᛞ ᛏᚺᛖᚱᛖ ᛁᛊ ᚾᛟ ᛖᛊᚲᚨᛈᛖ
 ### 6-1 | Thy Flesh Consumed
 ### 6-2 | Mind unhinged

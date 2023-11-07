@@ -1,4 +1,4 @@
-## The possesed
+## Possesed
 ### Grunt
 * This is the basic type of enemy.
 * First found in the [First day](https://github.com/FKrizekk/Virmalous/wiki/Locations#0-1--first-day) level.  
@@ -6,9 +6,9 @@
 **Behaviour**    
 * He slowly walks towards the player, slouched down. When in close proximity he attacks by sucking you (i mean thats what the animation looks like i dunno)
 
-## Religion
+## Religious
 
-## Robotic
+## Machines
 ### MonoCog
 * A robotic head floating magnetically in the middle of a very large Cogwheel. It has a piercing red eye that glows dominantly and you can also see two small cogwheels sticking out of his head.
 * First found in the [Work day](https://github.com/FKrizekk/Virmalous/wiki/Locations#2-1--work-day) level.  

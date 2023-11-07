@@ -1,13 +1,13 @@
 ## Basic info
 * Here you will find info on each of the locations that will be featured in the game as well as existing ones.
-* Most of the locations have a Prime demon (Boss) in their last level.
+* Most of the locations have a Higher demon (Boss) in their last level.
 
 ## A - Apartment
 * This is your home and base of operations, from where you will accept assignments, select and upgrade your weapons. You return here after every assignment so make sure you get to know it.
   
 ## 0 - Tutorial House
 * Assignment description: The owner has reported to us that there is paranormal activity in their house, go there and clean up the prime demon.
-### 0-1 | First day
+### 0-1 | First day [^1]
 ### 0-2 | Job well done
 This is a boss level!  
   
@@ -53,3 +53,5 @@ This is a boss level!
 ### 6-2 | Mind unhinged
 ### 6-3 | Deal with the devil
 This is a boss level!  
+
+[^1]: This is a reference to the fact that this is you first day on the job

@@ -12,5 +12,5 @@ Also note that this wiki (obviously) contains spoilers, so read at your own risk
 
 # Other links
 
-* https://fkrizekk.itch.io/virmalous
-* https://github.com/FKrizekk/Virmalous
+* [The game's itch.io](https://fkrizekk.itch.io/virmalous)
+* [The game's github](https://github.com/FKrizekk/Virmalous)

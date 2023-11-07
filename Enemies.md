@@ -23,4 +23,14 @@
 
 ## Astral entities
 
-## Flesh rooms/Hell
+## Flesh rooms
+
+## Bosses
+### **SPOILERS**
+### The Jester
+### The King
+### The Mastermind
+### The Queen
+### The Nightmare
+### The False God
+### The Devil

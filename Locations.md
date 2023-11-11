@@ -27,7 +27,8 @@ This is a boss level!
   
 ## 3 - Cave
 * Assignment description: The locals have been reporting strange sounds coming from this cave. They suspect it could be a prime demon. Go deal with it.
-### 3-1 | Fear the dark
+### 3-1 | 
+The level starts outside as you have to enter a cave containing a mineshaft (The mineshaft aesthetic ends after this level), contains a minecart
 ### 3-2 | World-Wide-Web
 ### 3-3 | Royal court
 This is a boss level!  
@@ -35,7 +36,7 @@ This is a boss level!
 ## 4 - Haunted House
 * Assignment description: 
 ### 4-1 | Malicious residency
-### 4-2 | Deja vu
+### 4-2 | Fear the dark
 ### 4-3 | Scarecrow
 ### 4-4 | Full moon nightmare
 This is a boss level!  

@@ -51,6 +51,6 @@ This is a boss level!
 ## 6 - Flesh rooms/Hell
 * Assignment description: ᛁᛟᚢ ᚨᚱᛖ ᚨᛚᚱᛖᛞᛁ ᛞᛖᛞ ᛏᚺᛖᚱᛖ ᛁᛊ ᚾᛟ ᛖᛊᚲᚨᛈᛖ ᛁᛟᚢ ᚨᚱᛖ ᚨᛚᚱᛖᛞᛁ ᛞᛖᛞ ᛏᚺᛖᚱᛖ ᛁᛊ ᚾᛟ ᛖᛊᚲᚨᛈᛖ
 ### 6-1 | Thy Flesh Consumed
-### 6-2 | Mind unhinged
+### 6-2 | Don't blink!
 ### 6-3 | Deal with the devil
 This is a boss level!  
